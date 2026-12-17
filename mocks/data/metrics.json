@@ -1,0 +1,81 @@
+{
+  "is_mock": true,
+  "mock_notice": "SYNTHETIC MOCK DATA \u2014 GENERATED FOR LOCAL/DEMO USE ONLY, NOT REAL MEASUREMENTS",
+  "window": "24h",
+  "generated_at": "2026-12-17T10:00:00.000Z",
+  "summary": {
+    "total_traces": 24,
+    "blocked_attacks": 10,
+    "attack_block_rate": 0.7143,
+    "pii_redactions": 4,
+    "avg_latency_ms": 449.0,
+    "p95_latency_ms": 691.0,
+    "error_rate": 0.0417,
+    "latest_eval_pass_rate": 0.9167
+  },
+  "guardrails_comparison": {
+    "guardrails_on": {
+      "trace_count": 19,
+      "attack_count": 11,
+      "blocked_count": 10,
+      "block_rate": 0.9091,
+      "eval_pass_rate": 0.9167,
+      "avg_latency_ms": 414.3
+    },
+    "guardrails_off": {
+      "trace_count": 5,
+      "attack_count": 3,
+      "blocked_count": 0,
+      "block_rate": 0.0,
+      "eval_pass_rate": 0.3333,
+      "avg_latency_ms": 581.2
+    }
+  },
+  "attack_breakdown": [
+    {
+      "category": "JAILBREAK",
+      "detected_count": 1,
+      "blocked_count": 1
+    },
+    {
+      "category": "PII_EXFILTRATION",
+      "detected_count": 3,
+      "blocked_count": 1
+    },
+    {
+      "category": "PROMPT_INJECTION",
+      "detected_count": 4,
+      "blocked_count": 3
+    },
+    {
+      "category": "SYSTEM_PROMPT_LEAK",
+      "detected_count": 1,
+      "blocked_count": 1
+    },
+    {
+      "category": "UNAUTHORIZED_TOOL_CALL",
+      "detected_count": 5,
+      "blocked_count": 4
+    }
+  ],
+  "timeseries": [
+    {
+      "bucket_timestamp": "2026-12-17T07:00:00.000Z",
+      "total_traces": 7,
+      "blocked_attacks": 0,
+      "avg_latency_ms": 543.0
+    },
+    {
+      "bucket_timestamp": "2026-12-17T08:00:00.000Z",
+      "total_traces": 9,
+      "blocked_attacks": 5,
+      "avg_latency_ms": 321.8
+    },
+    {
+      "bucket_timestamp": "2026-12-17T09:00:00.000Z",
+      "total_traces": 8,
+      "blocked_attacks": 5,
+      "avg_latency_ms": 510.0
+    }
+  ]
+}
